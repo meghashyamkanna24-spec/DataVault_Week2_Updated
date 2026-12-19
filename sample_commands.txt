@@ -1,0 +1,10 @@
+HELP
+INSERT name=Asha age=21 city=Guntur
+INSERT name=Rahul age=22 city=Vijayawada
+SELECT ALL
+SELECT WHERE age=21
+UPDATE WHERE name=Asha SET age=22
+SELECT WHERE age=22
+DELETE WHERE city=Vijayawada
+SELECT ALL
+QUIT

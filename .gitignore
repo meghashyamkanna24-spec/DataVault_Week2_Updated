@@ -1,0 +1,6 @@
+# Compiled program
+ datavault
+ datavault.exe
+
+# Persistent database file (local runtime data)
+datavault.db
